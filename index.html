@@ -210,7 +210,10 @@ button:hover{background:#fff}
 .ew .ewplates span{display:block;margin-top:2px}
 .ew .fig{display:flex;gap:6px;align-items:flex-start;margin:10px 0}
 .ew .fig img{width:480px;max-width:100%;border:0;display:block}
-.ew .vcap{writing-mode:vertical-rl;font-family:Arial,Helvetica,sans-serif;font-size:10.5px;line-height:1.3;max-height:270px}
+.ew .vcap{writing-mode:vertical-rl;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.35;height:270px}
+@media(max-width:600px){.ew .fig{flex-direction:column}.ew .vcap{writing-mode:horizontal-tb;height:auto;font-size:14px}}
+.ew .watchline{font-size:24px}
+@media(max-width:600px){.ew .watchline{font-size:20px}}
 .ew footer{font-style:italic;font-size:14px;border-top:1px solid #999;margin-top:28px;padding-top:6px}
 @media(max-width:1000px){.ew .page{grid-template-columns:minmax(0,1fr)}.ew .log{position:static}}
 @media(max-width:700px){.ew .vert{display:none}.ew .page{padding-left:16px}}
@@ -228,14 +231,10 @@ button:hover{background:#fff}
   <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;margin:-6px 0 14px">[ <a href="#guestbook">Sign our guestbook</a> <b style="font-size:10px">NEW!</b> | <a href="#came-back">Things that came back</a> <b style="font-size:10px">NEW!</b> | <a href="#report">Report something</a> <b style="font-size:10px">NEW!</b> | <a href="#live">Watch live</a> | <a href="#documents">Documents</a> | <a href="#mirrors">Mirrors</a> ]</div>
   <p>Every <a href="#bhb">Black Hole Bin</a> sends things to the same place: a black hole that BHB calls “the receiving body”. Old Bins had a meter that showed how full the Bin was. But a Black Hole Bin is never emptied, so every meter in every home showed the same thing: how full the black hole was getting. People did not like to watch the needle go up. In E.Y. 0213, BHB took the meter off, but inside the company, someone still had to measure it.</p>
   <p>We used to work for BHB Corp., in the department that measured the receiving body. In E.Y. 0293, the numbers suddenly went up very fast. We were told to stop measuring, so we left the company. Now we are a group of <a href="#note-first">former employees and volunteers</a> who have filmed <a href="#live">the black hole</a> every night since <a href="#day-1">Day 1</a>, from an <a href="#contact">old observatory</a>. A full record is available <a href="#all-days">online</a> and as <a href="#archives">compressed archives</a>. We can be contacted by <a href="#contact">email</a>, or at the observatory on Thursdays.</p>
-  <p id="register">From the BHB design register (public records):</p>
-  <ul>
-   <li><a href="#doc-gen0">Gen 0</a>, containment vessel, E.Y. 0000. Capacity: measured.</li>
-   <li><a href="#doc-gen1">Gen 1</a>, public waste column, E.Y. 0047. Capacity: measured.</li>
-   <li><a href="#doc-gen2">Gen 2</a>, household unit with mass meter, E.Y. 0112. Capacity: measured.</li>
-   <li><a href="#doc-gen3">Gen 3</a>, meter removed, E.Y. 0213. Capacity: not stated.</li>
-   <li>Today, Go, Standard, Pro and Pro Limited Edition, E.Y. 0305. Capacity: not stated.</li>
-  </ul>
+  <h2>Live observation</h2>
+  <div class="fig"><a href="#live"><img src="day4382.jpg" alt="Live view of the receiving body, CAM 03"></a><span class="vcap">„CAM 03, Day 4,382.“ Live now, 18,204 watching. Source: mirror 4.</span></div>
+  <p class="watchline"><a href="#live"><b>Watch the live stream</b></a>, or <a href="#download">download the last 10 minutes</a> (24 MB).</p>
+
   <p>The receiving body on <a href="#day-1">Day 1</a>, <a href="#day-410">Day 410</a>, <a href="#day-1206">Day 1,206</a>, <a href="#day-2930">Day 2,930</a> and <a href="#live">today</a>:</p>
   <div class="ewplates">
    <a href="#day-1"><img src="day0001.jpg" alt="Day 1"><span>Day 1</span></a>
@@ -260,10 +259,6 @@ button:hover{background:#fff}
    <a href="#art-dept">BHB closes measurement department</a>, Business Today, Day 3
   </div>
 
-  <h2>Live observation</h2>
-  <div class="fig"><a href="#live"><img src="day4382.jpg" alt="Live view of the receiving body, CAM 03"></a><span class="vcap">„CAM 03, Day 4,382.“ Live now, 18,204 watching. Source: mirror 4.</span></div>
-  <p><a href="#live"><b>Watch the live stream</b></a>, or <a href="#download">download the last 10 minutes</a> (24 MB).</p>
-
   <h2 id="records">Records</h2>
   <p>Some of the records we keep are listed below. There is also a complete <a href="#all-days">list of all 4,382 days</a>. Most of them are <b>draft</b> quality. This will be fixed shortly.</p>
   <ul>
@@ -280,6 +275,16 @@ button:hover{background:#fff}
     <li><a href="#day-2930">Day 2,930</a>, moved to CAM 03, the old frame was too small</li>
     <li><a href="#day-410">Day 410</a>, end of the first year, already a little wider</li>
     <li><a href="#day-1">Day 1</a>, first recording, 214 views</li></ul></li>
+  </ul>
+
+  <h2 id="register">Documents</h2>
+  <p>From the BHB design register (public records). <a href="#documents">See all documents</a>.</p>
+  <ul>
+   <li><a href="#doc-gen0">Gen 0</a>, containment vessel, E.Y. 0000. Capacity: measured.</li>
+   <li><a href="#doc-gen1">Gen 1</a>, public waste column, E.Y. 0047. Capacity: measured.</li>
+   <li><a href="#doc-gen2">Gen 2</a>, household unit with mass meter, E.Y. 0112. Capacity: measured.</li>
+   <li><a href="#doc-gen3">Gen 3</a>, meter removed, E.Y. 0213. Capacity: not stated.</li>
+   <li>Today, Go, Standard, Pro and Pro Limited Edition, E.Y. 0305. Capacity: not stated.</li>
   </ul>
 
   <h2 id="notes">Notes</h2>
@@ -401,6 +406,26 @@ setInterval(()=>{ viewers += Math.round((Math.random()-0.4)*40); $('viewers').te
 const v = $('v');
 v.play().catch(()=>{});
 
+/* ---------- shared database (Firestore, via REST) ---------- */
+const FS_BASE = 'https://firestore.googleapis.com/v1/projects/exit-8d0ba/databases/(default)/documents';
+const FS_KEY = 'AIzaSyC6L2pWqts1dwqac_0bxk0Lw0yGUgI1Qpk';
+const DB = {
+  on: typeof fetch === 'function' && /^https?:$/.test(location.protocol),
+  enc(o){ const f = {}; for (const k in o) f[k] = k === 'ts' ? {timestampValue: o[k]} : {stringValue: String(o[k])}; return {fields: f}; },
+  dec(doc){ const f = doc.fields || {}, o = {id: doc.name.split('/').pop()}; for (const k in f) o[k] = f[k].stringValue !== undefined ? f[k].stringValue : f[k].timestampValue; o.ms = o.ts ? Date.parse(o.ts) : 0; return o; },
+  async put(col, data){
+    const r = await fetch(FS_BASE + '/' + col + '?key=' + FS_KEY, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(DB.enc(Object.assign({}, data, {ts: new Date().toISOString()})))});
+    if (!r.ok) throw new Error('db ' + r.status);
+    return DB.dec(await r.json());
+  },
+  async list(col, n){
+    const r = await fetch(FS_BASE + ':runQuery?key=' + FS_KEY, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({structuredQuery: {from: [{collectionId: col}], orderBy: [{field: {fieldPath: 'ts'}, direction: 'DESCENDING'}], limit: n}})});
+    if (!r.ok) throw new Error('db ' + r.status);
+    const rows = await r.json();
+    return rows.filter(x => x.document).map(x => DB.dec(x.document));   // newest first
+  }
+};
+
 /* ---------- chat ---------- */
 const box = $('msgs');
 const seen = new Set();
@@ -473,8 +498,33 @@ $('f').addEventListener('submit', e => {
   seen.add(id);
   add(name, t, 'me');
   $('msg').value = '';
+  if (DB.on) { mineQ.push(name + '|' + t.slice(0,160)); DB.put('chat', {n: name, t: t.slice(0,160)}).then(d => markSeen(d.id)).catch(() => {}); }
   if (room) { try { const r = room.emit('chat', {id, name, text: t.slice(0,160)}); if (r && r.catch) r.catch(()=>{}); } catch(_){} }
 });
+
+
+/* shared chat via database: messages from everyone, also after reload */
+const dbSeen = new Set(store.get('dbseen', []));
+const mineQ = [];
+function markSeen(id){ dbSeen.add(id); store.set('dbseen', [...dbSeen].slice(-400)); }
+let firstPoll = true;
+async function pollChat(){
+  if (!DB.on) return;
+  try {
+    const docs = (await DB.list('chat', 25)).reverse();
+    const fresh = docs.filter(d => !dbSeen.has(d.id) && typeof d.t === 'string');
+    (firstPoll ? fresh.slice(-8) : fresh).forEach(d => {
+      const key = (d.n || '') + '|' + d.t, i = mineQ.indexOf(key);
+      markSeen(d.id);
+      if (i >= 0) { mineQ.splice(i, 1); return; }          // my own message, already shown
+      const dt = new Date(d.ms || Date.now());
+      add(String(d.n || 'viewer').slice(0,24), String(d.t).slice(0,160), '', '[' + String(dt.getHours()).padStart(2,'0') + ':' + String(dt.getMinutes()).padStart(2,'0') + ']');
+    });
+    docs.forEach(d => markSeen(d.id));
+    firstPoll = false;
+  } catch(_) {}
+}
+pollChat(); setInterval(pollChat, 4000);
 
 /* shared chat: everyone who has the page open right now */
 if (window.claude && typeof window.claude.use === 'function') {
@@ -638,36 +688,70 @@ function postEl(key, base, title, tagParts, flair, replies, isText){
   return post;
 }
 const dayNum = d => +String(d).replace(/,/g, '');
-function keyOf(k, x){ return k + ':' + (x.no || (x.u + '|' + x.d + '|' + x.t.slice(0, 20))); }
+function keyOf(k, x){ return k + ':' + (x.id || x.no || (x.u + '|' + x.d + '|' + x.t.slice(0, 20))); }
 function paintSort(k){ document.querySelectorAll('.rd-sort a').forEach(a => a.classList.toggle('on', a.dataset.sort === sortBy[k])); }
 function renderGuest(){
   const box = $('gblist'); if (!box) return; box.textContent = '';
-  let list = GUEST.slice(); if (sortBy.guestbook === 'top') list.sort((a, b) => (b.s + (votes[keyOf('guestbook', b)] || 0)) - (a.s + (votes[keyOf('guestbook', a)] || 0)));
+  let list = remoteGuest.concat(GUEST); if (sortBy.guestbook === 'top') list.sort((a, b) => (b.s + (votes[keyOf('guestbook', b)] || 0)) - (a.s + (votes[keyOf('guestbook', a)] || 0)));
   for (const g of list) box.appendChild(postEl(keyOf('guestbook', g), g.s, g.t, ['submitted on Day ' + g.d + ' by ', userEl(g.u)], null, g.r, true));
   paintSort('guestbook');
 }
 function renderCame(){
   const box = $('cblist'); if (!box) return; box.textContent = '';
-  for (const c of CAME){ const g = el('div','gb'); g.appendChild(el('div','who', 'Report no. ' + c.no + ' · Day ' + c.d + ' · ' + c.model + ' · ' + c.place)); g.appendChild(el('div','', c.t)); box.appendChild(g); }
+  for (const c of remoteReports.concat(CAME)){ const g = el('div','gb'); g.appendChild(el('div','who', 'Report no. ' + c.no + ' · Day ' + c.d + ' · ' + c.model + ' · ' + c.place)); g.appendChild(el('div','', c.t)); box.appendChild(g); }
 }
+let remoteGuest = [], remoteReports = [];
+async function loadGuest(){
+  if (!DB.on) return;
+  try { remoteGuest = (await DB.list('guest', 200)).filter(d => typeof d.t === 'string').map(d => Object.assign(U(String(d.n || 'anonymous').slice(0,30), '4,382', String(d.t).slice(0,300), 1), {id: d.id})); renderGuest(); } catch(_) {}
+}
+async function loadReports(){
+  if (!DB.on) return;
+  try {
+    const docs = (await DB.list('reports', 300)).filter(d => typeof d.t === 'string');
+    const total = docs.length;
+    remoteReports = docs.map((d, i) => ({id: d.id, no: (7 + total - i).toLocaleString('en-US'), d: '4,382', model: String(d.m || 'I don’t know').slice(0,40), place: String(d.p || 'unknown').slice(0,60), t: String(d.t).slice(0,140)}));
+    renderCame();
+  } catch(_) {}
+  return remoteReports;
+}
+setInterval(() => { const h = location.hash.slice(1); if (h === 'guestbook') loadGuest(); if (h === 'came-back') loadReports(); }, 15000);
 function hookSort(k, fn){ document.querySelectorAll('.rd-sort a').forEach(a => a.onclick = e => { e.preventDefault(); sortBy[k] = a.dataset.sort; fn(); }); }
 function afterRender(h){
   if (h === 'guestbook'){
-    renderGuest(); hookSort('guestbook', renderGuest);
-    $('gbf').addEventListener('submit', e => { e.preventDefault(); const m = $('gbm').value.trim(); if (!m) return; const entry = U(($('gbn').value.trim() || 'anonymous').slice(0,30), '4,382', m.slice(0,300), 1); GUEST.unshift(entry); myGuest.unshift(entry); store.set('guest', myGuest); $('gbm').value=''; sortBy.guestbook = 'new'; renderGuest(); });
+    renderGuest(); hookSort('guestbook', renderGuest); loadGuest();
+    $('gbf').addEventListener('submit', async e => {
+      e.preventDefault(); const m = $('gbm').value.trim(); if (!m) return;
+      const entry = U(($('gbn').value.trim() || 'anonymous').slice(0,30), '4,382', m.slice(0,300), 1);
+      $('gbm').value = ''; sortBy.guestbook = 'new';
+      try { if (!DB.on) throw 0; const d = await DB.put('guest', {n: entry.u, t: entry.t}); entry.id = d.id; remoteGuest.unshift(entry); }
+      catch(_) { GUEST.unshift(entry); myGuest.unshift(entry); store.set('guest', myGuest); }
+      renderGuest();
+    });
   }
-  if (h === 'came-back') renderCame();
+  if (h === 'came-back') { renderCame(); loadReports(); }
   if (h === 'report'){
-    $('rpf').addEventListener('submit', e => {
+    $('rpf').addEventListener('submit', async e => {
       e.preventDefault(); const w = $('rpw').value.trim(); if (!w) return;
-      reportNo += 1;
       const alone = document.querySelector('input[name=rpa]:checked').value === 'yes' ? '' : ' (and more)';
-      const rep = {no: reportNo.toLocaleString('en-US'), d: '4,382', model: $('rpm').value, place: ($('rpl').value.trim() || 'unknown').slice(0,60), t: w.slice(0,120) + alone, s: 1, r: []};
-      CAME.unshift(rep); myReports.unshift(rep); store.set('reports', myReports); store.set('reportNo', reportNo);
+      const model = $('rpm').value, place = ($('rpl').value.trim() || 'unknown').slice(0,60), text = w.slice(0,120) + alone, stopped = $('rps').checked;
+      $('rpf').reset();
+      let no = null;
+      try {
+        if (!DB.on) throw 0;
+        const d = await DB.put('reports', {t: text, m: model, p: place});
+        const list = await loadReports(); const mine = (list || []).find(x => x.id === d.id);
+        no = mine ? mine.no : null;
+      } catch(_) {}
+      if (!no) {
+        reportNo += 1; no = reportNo.toLocaleString('en-US');
+        const rep = {no, d: '4,382', model, place, t: text, s: 1, r: []};
+        CAME.unshift(rep); myReports.unshift(rep); store.set('reports', myReports); store.set('reportNo', reportNo);
+      }
       const ok = $('rpok'); ok.textContent = '';
-      const b = el('div','ok'); b.appendChild(el('b','', 'Thank you. Your report no. ' + reportNo.toLocaleString('en-US') + ' has been received.'));
-      b.appendChild(el('div','', $('rps').checked ? 'And thank you for stopping. It matters.' : 'We read all of them.'));
-      ok.appendChild(b); $('rpf').reset();
+      const b = el('div','ok'); b.appendChild(el('b','', 'Thank you. Your report no. ' + no + ' has been received.'));
+      b.appendChild(el('div','', stopped ? 'And thank you for stopping. It matters.' : 'We read all of them.'));
+      ok.appendChild(b);
     });
   }
 }
